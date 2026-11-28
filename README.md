@@ -8,12 +8,13 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [HTML 讲义批注](course/lecture/html_teach.md) | 生成离线可读的交互式讲义，点击原文区域打开对应批注，支持编号、顺序阅读和翻页。 |
+| [HTML 讲义批注](course/lecture/html_teach.md) | 生成离线可读的交互式讲义，悬停数字编号预览批注范围，点击编号打开批注，支持公式推导讲解、顺序阅读和翻页。 |
 | [PDF 讲义批注](course/lecture/pdf_teach.md) | 按讲义顺序制作原文与中文复述相对应的 PDF 批注版，并保留生成源文件。 |
 | [论文收集与下载](find_prof/paper.md) | 根据 Google Scholar 名单查找正文，处理去重、版本、下载验证和断点续跑。 |
 | [学者研究方向分析](find_prof/analyze.md) | 根据论文数据分析研究子方向、关注点变化、方法、数据来源与合作关系。 |
 | [论文采集测试记录](find_prof/Paper_Collection_Workflow.md) | 保留一次实际采集中的验证码、浏览器会话、作者匹配和出版商下载问题及处理结果。 |
 | [科研与竞赛答辩笔记](presentation/defense/defense_tips.md) | 整理项目论证、展示表达、PPT 设计和现场问答的准备方法，附原视频与时间索引。 |
+| [工作流程交接提示词](write_handoff.md) | 将一次满意成果的制作流程、方法和个人偏好整理成交接文档，供后续对话或其他 AI 参考复用。 |
 
 ## 使用方法
 
